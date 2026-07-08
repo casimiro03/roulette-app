@@ -1,0 +1,6 @@
+Hacer flashcards de los conceptos fundamentales que explica Guttag (algoritmos clasicos de teoria de grafos)
+Testear el codigo con pytest usando el ejemplo de My Little Pony
+Portar el codigo a JS para visualizar las relaciones entre nodos
+Implementar BFS
+Implementar DFS
+Pivotear el problema: entender que onda una ontologia aplicada a un grafo

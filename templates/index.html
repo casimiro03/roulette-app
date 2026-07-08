@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ruleta de decisiones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <span class="eyebrow">// decision engine</span>
+      <h1>la ruleta de las mil elecciones</h1>
+      <p class="subtitle">
+        demasiado tiempo eligiendo qué hacer es tiempo que no estás haciendo. cargá tus
+        opciones, giralo, empezá.
+      </p>
+    </header>
+
+    <main class="grid">
+      <section class="panel panel--list" aria-label="opciones">
+        <h2>adjacency_list <span class="count" id="entry-count">(0)</span></h2>
+
+        <div class="loader">
+          <label for="bulk-input">una opción por línea</label>
+          <textarea
+            id="bulk-input"
+            rows="6"
+            placeholder="implementar bfs&#10;implementar dfs&#10;..."
+          ></textarea>
+
+          <div class="loader-actions">
+            <label class="file-btn" for="file-input">
+              cargar .txt
+              <input type="file" id="file-input" accept=".txt,text/plain" hidden />
+            </label>
+            <button id="append-btn" class="btn btn--primary" type="button">agregar</button>
+            <button id="replace-btn" class="btn btn--ghost" type="button">reemplazar todo</button>
+          </div>
+        </div>
+
+        <ul id="entries" class="node-list"></ul>
+        <p id="empty-hint" class="empty-hint">todavía no hay nodos cargados.</p>
+
+        <button id="clear-btn" class="btn btn--danger btn--small" type="button">
+          vaciar todo
+        </button>
+      </section>
+
+      <section class="panel panel--wheel" aria-label="ruleta">
+        <div class="wheel-wrap">
+          <div class="pointer" aria-hidden="true"></div>
+          <div id="wheel" class="wheel"></div>
+          <p id="wheel-placeholder" class="wheel-placeholder">cargá opciones<br />para armar la ruleta</p>
+          <div class="wheel-hub" aria-hidden="true"></div>
+        </div>
+        <button id="spin-btn" class="btn btn--primary btn--spin" type="button" disabled>
+          girar
+        </button>
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>persiste en <code>data/entries.json</code> · sin opciones hardcodeadas en el código</p>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

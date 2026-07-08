@@ -1,0 +1,26 @@
+[
+  {
+    "id": "00ff3e5f-4dfc-4c8d-be9f-94111aa1eee4",
+    "text": "- make flashcards of the fundamental concepts guttang explain like: the common algorithms used in graph theory"
+  },
+  {
+    "id": "829d6f20-61fe-4028-afd9-2a88cf091716",
+    "text": "- test the code using pytest and the my little pony example"
+  },
+  {
+    "id": "59c45783-536e-4671-83e4-a6c3b8cad674",
+    "text": "- pass it to js to visualize the relatioships"
+  },
+  {
+    "id": "fa08a2c4-0068-4d73-937f-ed7bb61a848d",
+    "text": "- implement bfs"
+  },
+  {
+    "id": "6f2b006e-179e-484c-9bad-89867d7e6be2",
+    "text": "- implement dfs"
+  },
+  {
+    "id": "5a06ea85-5f83-45cc-a696-f7523351522a",
+    "text": "- pivot the problem to undertand what ta heck an ontology is applied in the graph"
+  }
+]
